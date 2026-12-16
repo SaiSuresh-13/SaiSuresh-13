@@ -1,17 +1,18 @@
 # Chowdhari Sai Suresh
 
-I’m an M.Sc. Digital Engineering student at Bauhaus-Universität Weimar with a background in electronics and communication engineering. I’m looking for a **paid internship or working-student role in Germany** in simulation, sensor verification or test automation.
+I’m an M.Sc. Digital Engineering student at Bauhaus-Universität Weimar with a background in electronics and communication engineering. I’m looking for a **paid internship or working-student role in Germany** in RF engineering, simulation or test automation.
 
-## How I check a sensor model
+## [Square microstrip patch antenna](https://github.com/SaiSuresh-13/hfss-square-patch-antenna)
 
-In my SMART university project, I model a piezoelectric sensor under open-circuit and short-circuit conditions. I compare simulated voltage, charge and displacement with analytical predictions and check whether the results are consistent across two mesh resolutions.
+Our B.Tech team studied patch antennas for a 3.5 GHz design target. The repository includes the editable Ansys HFSS model, archived simulation data and plots of S₁₁, VSWR, gain and radiation patterns.
 
-I use ANSYS Mechanical, MAPDL and PyMAPDL for this work.
+I co-authored [*Miniaturized Microstrip Patch Antennae for 5G Applications*](https://jespublication.com/upload/2023-V14I5040.pdf) in the *Journal of Engineering Sciences* (May 2023).
 
-## Other academic work
+## Other engineering projects
 
-- **Software testing** — Developed Java features and JUnit tests, and implemented and tested SAT-based feature model analysis.
-- **Structural reliability** — Used MATLAB and UQLab for Monte Carlo simulation, random fields and first-order reliability analysis.
-- **RF engineering** — Worked with HFSS for electromagnetic simulation and co-authored *Miniaturized Microstrip Patch Antennae for 5G Applications* (Journal of Engineering Sciences, May 2023).
+- **SMART sensor modelling** — I compare piezoelectric sensor simulations in ANSYS Mechanical with analytical predictions across two mesh resolutions.
+- **[Software testing](https://github.com/SaiSuresh-13/sat-feature-model-analysis)** — I developed Java features, wrote JUnit tests and implemented SAT-based feature model analysis.
+- **[PC configuration](https://github.com/SaiSuresh-13/java-smt-pc-configuration)** — I used JavaSMT to check component compatibility and budget constraints.
+- **Structural reliability** — I used MATLAB and UQLab for Monte Carlo simulation, random fields and first-order reliability analysis.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/sai-suresh-417a4a1a5/)
