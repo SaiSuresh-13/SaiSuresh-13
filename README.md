@@ -8,11 +8,13 @@ Our B.Tech team studied patch antennas for a 3.5 GHz design target. The reposito
 
 I co-authored [*Miniaturized Microstrip Patch Antennae for 5G Applications*](https://jespublication.com/upload/2023-V14I5040.pdf) in the *Journal of Engineering Sciences* (May 2023).
 
-## Other engineering projects
+## Other engineering projects and coursework
 
 - **SMART sensor modelling** — I compare piezoelectric sensor simulations in ANSYS Mechanical with analytical predictions across two mesh resolutions.
 - **[Software testing](https://github.com/SaiSuresh-13/sat-feature-model-analysis)** — I developed Java features, wrote JUnit tests and implemented SAT-based feature model analysis.
 - **[PC configuration](https://github.com/SaiSuresh-13/java-smt-pc-configuration)** — I used JavaSMT to check component compatibility and budget constraints.
+- **Computer vision (PCV)** — I used MATLAB to stitch images, estimate camera projection matrices and check epipolar geometry.
+- **Image analysis** — My Python coursework included Hough line detection, shape matching with Fourier descriptors and marker-based watershed segmentation.
 - **Structural reliability** — I used MATLAB and UQLab for Monte Carlo simulation, random fields and first-order reliability analysis.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/sai-suresh-417a4a1a5/)
