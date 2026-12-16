@@ -13,8 +13,8 @@ I co-authored [*Miniaturized Microstrip Patch Antennae for 5G Applications*](htt
 - **SMART sensor modelling** — I compare piezoelectric sensor simulations in ANSYS Mechanical with analytical predictions across two mesh resolutions.
 - **[Software testing](https://github.com/SaiSuresh-13/sat-feature-model-analysis)** — I developed Java features, wrote JUnit tests and implemented SAT-based feature model analysis.
 - **[PC configuration](https://github.com/SaiSuresh-13/java-smt-pc-configuration)** — I used JavaSMT to check component compatibility and budget constraints.
-- **Computer vision (PCV)** — I used MATLAB to stitch images, estimate camera projection matrices and check epipolar geometry.
-- **Image analysis** — My Python coursework included Hough line detection, shape matching with Fourier descriptors and marker-based watershed segmentation.
+- **[Computer vision (PCV)](https://github.com/SaiSuresh-13/pcv-matlab)** — I used MATLAB to stitch images, estimate camera projection matrices and check epipolar geometry.
+- **[Image analysis](https://github.com/SaiSuresh-13/image-analysis-python)** — My Python coursework included K-means clustering, shape matching with Fourier descriptors and marker-based watershed segmentation.
 - **Structural reliability** — I used MATLAB and UQLab for Monte Carlo simulation, random fields and first-order reliability analysis.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/sai-suresh-417a4a1a5/)
